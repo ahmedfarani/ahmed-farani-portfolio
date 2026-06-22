@@ -186,8 +186,8 @@ nav a.active {
   width: 32vw;
   max-width: 38rem;
   border-radius: 50%;
+  box-shadow: 0 0 30px rgba(183,75,75,0.5);
   border: 4px solid #b74b4b;
-  box-shadow: 0 0 30px solid #b74b4b;
   cursor: pointer;
   transition: 0.3s linear;
 }
