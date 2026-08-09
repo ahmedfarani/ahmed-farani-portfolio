@@ -3,23 +3,28 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Ahmed Farani — Software Engineering student building web, Android and backend systems."
+    />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
     />
     <link rel="stylesheet" href="style.css" />
-    <title>Portfolio Website</title>
+    <title>Ahmed Farani | Software Engineer</title>
   </head>
   <body>
     <header>
-      <a href="#" class="logo">Ahmed</a>
+      <a href="#home" class="logo">Ahmed<span>.</span></a>
       <nav id="navbar">
-        <a href="#" class="active">Home</a>
-        <a href="#">Services</a>
-        <a href="#">Skills</a>
-        <a href="#">Education</a>
-        <a href="#">Experience</a>
-        <a href="#">Contact</a>
+        <a href="#home" class="active">Home</a>
+        <a href="#services">Services</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
       </nav>
 
       <!-- Hamburger icon — visible only on mobile via CSS -->
@@ -35,13 +40,14 @@
     </header>
 
     <!-- ========== HOME SECTION ========== -->
-    <section class="home">
+    <section class="home" id="home">
       <div class="home-img">
         <img src="main.png" alt="Ahmed's photo" />
       </div>
       <div class="home-content">
+        <p class="hello-tag">// Hello, world</p>
         <h1>Hi, It's <span>Ahmed</span></h1>
-        <h3 class="typing-text">I'm a <span></span></h3>
+        <h3 class="typing-text">I'm a <span id="typed-role"></span></h3>
         <p>
           Software Engineering student with solid programming skills and
           hands-on experience in building projects. Passionate about learning
@@ -49,17 +55,499 @@
           well-structured solutions.
         </p>
         <div class="social-icons">
-          <a href="https://www.linkedin.com/in/ahmed-farani-7b3a6b22a/"
+          <a
+            href="https://www.linkedin.com/in/ahmed-farani-7b3a6b22a/"
+            target="_blank"
+            rel="noopener"
+            aria-label="LinkedIn"
             ><i class="fa-brands fa-linkedin"></i
           ></a>
-          <a href="https://github.com/ahmedfarani"
+          <a
+            href="https://github.com/ahmedfarani"
+            target="_blank"
+            rel="noopener"
+            aria-label="GitHub"
             ><i class="fa-brands fa-github"></i
           ></a>
-          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
-          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a
+            href="https://www.instagram.com/ahmad_farani19/"
+            target="_blank"
+            rel="noopener"
+            aria-label="Instagram"
+            ><i class="fa-brands fa-instagram"></i
+          ></a>
+          <a
+            href="mailto:ahmadfarani268@gmail.com"
+            aria-label="Email"
+            ><i class="fa-solid fa-envelope"></i
+          ></a>
         </div>
-        <a href="#" class="btn">Hire me</a>
+        <div class="home-btns">
+          <a href="#projects" class="btn">View my work</a>
+          <a href="#contact" class="btn btn-outline">Get in touch</a>
+        </div>
       </div>
     </section>
+
+    <!-- ========== SERVICES / WHAT I DO ========== -->
+    <section class="services" id="services">
+      <h2 class="heading">What I <span>Do</span></h2>
+      <p class="section-sub">
+        Areas I focus on, from user-facing apps to the systems running behind
+        them.
+      </p>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <i class="fa-solid fa-code"></i>
+          <h3>Web Development</h3>
+          <p>
+            Responsive, accessible websites built with clean HTML, CSS and
+            JavaScript — from landing pages to full platforms.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <i class="fa-brands fa-android"></i>
+          <h3>Android Development</h3>
+          <p>
+            Native Android apps in Java, covering local storage, CRUD flows
+            and standard XML UI patterns.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <i class="fa-solid fa-diagram-project"></i>
+          <h3>Backend &amp; OOP Systems</h3>
+          <p>
+            Domain modeling, design patterns and data structures in Kotlin
+            and Java, built for correctness and clean architecture.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <i class="fa-solid fa-fire"></i>
+          <h3>Firebase &amp; Cloud</h3>
+          <p>
+            Firebase-backed apps with role-based access, security rules and
+            real-time data for multi-user platforms.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section class="skills" id="skills">
+      <h2 class="heading">My <span>Skills</span></h2>
+      <p class="section-sub">Languages, tools and concepts I work with.</p>
+
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3><i class="fa-solid fa-terminal"></i> Languages</h3>
+          <div class="tag-list">
+            <span class="tag"><i class="fa-brands fa-java"></i> Java</span>
+            <span class="tag">Kotlin</span>
+            <span class="tag"
+              ><i class="fa-brands fa-python"></i> Python</span
+            >
+            <span class="tag"><i class="fa-brands fa-html5"></i> HTML5</span>
+            <span class="tag"><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+            <span class="tag"
+              ><i class="fa-brands fa-js"></i> JavaScript</span
+            >
+            <span class="tag">SQL</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3><i class="fa-solid fa-layer-group"></i> Frameworks &amp; Platforms</h3>
+          <div class="tag-list">
+            <span class="tag"
+              ><i class="fa-brands fa-android"></i> Android SDK</span
+            >
+            <span class="tag"><i class="fa-solid fa-fire"></i> Firebase</span>
+            <span class="tag">Firestore</span>
+            <span class="tag">GitHub Pages</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3><i class="fa-solid fa-sitemap"></i> Concepts</h3>
+          <div class="tag-list">
+            <span class="tag">OOP</span>
+            <span class="tag">Design Patterns</span>
+            <span class="tag">Data Structures</span>
+            <span class="tag">Clean Code</span>
+            <span class="tag">Recursive-Descent Parsing</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3><i class="fa-solid fa-toolbox"></i> Tools</h3>
+          <div class="tag-list">
+            <span class="tag"><i class="fa-brands fa-git-alt"></i> Git</span>
+            <span class="tag"><i class="fa-brands fa-github"></i> GitHub</span>
+            <span class="tag">Git Flow</span>
+            <span class="tag">Android Studio</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section class="projects" id="projects">
+      <h2 class="heading">My <span>Projects</span></h2>
+      <p class="section-sub">
+        A few things I've built and shipped — full source on
+        <a href="https://github.com/ahmedfarani" target="_blank" rel="noopener"
+          >GitHub</a
+        >.
+      </p>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <article class="project-card">
+          <div class="project-window">
+            <div class="window-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="window-path">~/gazas-memory-platform</span>
+          </div>
+          <div class="project-body">
+            <h3>Gaza's Memory Platform</h3>
+            <p>
+              An interactive web app for documenting and sharing personal
+              stories from Gaza, with Guest, Registered User and Admin
+              roles, Firestore security rules and a full mobile-friendly
+              interface. Hosted on GitHub Pages.
+            </p>
+            <div class="tag-list">
+              <span class="tag">HTML/CSS/JS</span>
+              <span class="tag">Firebase</span>
+              <span class="tag">Firestore Rules</span>
+            </div>
+            <a
+              href="https://github.com/ahmedfarani/Gaza-s-Memory-Platform"
+              target="_blank"
+              rel="noopener"
+              class="project-link"
+              >View repository <i class="fa-solid fa-arrow-up-right-from-square"></i
+            ></a>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card">
+          <div class="project-window">
+            <div class="window-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="window-path">~/academic-mostaqel-platform</span>
+          </div>
+          <div class="project-body">
+            <h3>Academic Mostaqel Platform</h3>
+            <p>
+              A responsive academic web platform built with HTML5 and CSS3,
+              featuring a full navigation system and organized departments
+              and student services.
+            </p>
+            <div class="tag-list">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">Responsive UI</span>
+            </div>
+            <a
+              href="https://github.com/ahmedfarani/Academic-Mostaqel-Platform"
+              target="_blank"
+              rel="noopener"
+              class="project-link"
+              >View repository <i class="fa-solid fa-arrow-up-right-from-square"></i
+            ></a>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card">
+          <div class="project-window">
+            <div class="window-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="window-path">~/contact-list-app</span>
+          </div>
+          <div class="project-body">
+            <h3>Contact List App</h3>
+            <p>
+              A native Android contact manager built with Java and XML,
+              supporting full CRUD operations with local persistence via
+              SharedPreferences.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Java</span>
+              <span class="tag">Android</span>
+              <span class="tag">CRUD</span>
+            </div>
+            <a
+              href="https://github.com/ahmedfarani/ContactListApp"
+              target="_blank"
+              rel="noopener"
+              class="project-link"
+              >View repository <i class="fa-solid fa-arrow-up-right-from-square"></i
+            ></a>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="project-card">
+          <div class="project-window">
+            <div class="window-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="window-path">~/phone-directory</span>
+          </div>
+          <div class="project-body">
+            <h3>Phone Directory System</h3>
+            <p>
+              A Python console application for contact management, with a
+              secure admin login to add, update, delete and view saved
+              contacts.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">CLI</span>
+              <span class="tag">Auth</span>
+            </div>
+            <a
+              href="https://github.com/ahmedfarani/Phone-Directory"
+              target="_blank"
+              rel="noopener"
+              class="project-link"
+              >View repository <i class="fa-solid fa-arrow-up-right-from-square"></i
+            ></a>
+          </div>
+        </article>
+
+        <!-- Project 5 -->
+        <article class="project-card">
+          <div class="project-window">
+            <div class="window-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="window-path">~/codeforgaza-company</span>
+          </div>
+          <div class="project-body">
+            <h3>CodeForGaza Company</h3>
+            <p>
+              A platform concept for a tech-training company that empowers
+              students in Gaza, with an organized program catalog and
+              admission flow.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Java</span>
+              <span class="tag">OOP</span>
+            </div>
+            <a
+              href="https://github.com/ahmedfarani/CodeForGaza-Company"
+              target="_blank"
+              rel="noopener"
+              class="project-link"
+              >View repository <i class="fa-solid fa-arrow-up-right-from-square"></i
+            ></a>
+          </div>
+        </article>
+
+        <!-- Project 6 -->
+        <article class="project-card">
+          <div class="project-window">
+            <div class="window-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="window-path">~/mobile-app-development-1</span>
+          </div>
+          <div class="project-body">
+            <h3>Mobile App Development I</h3>
+            <p>
+              A collection of practical projects and exercises from my
+              introductory Mobile App Development course, covering core
+              Android fundamentals.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Java</span>
+              <span class="tag">Android</span>
+            </div>
+            <a
+              href="https://github.com/ahmedfarani/Mobile-App-Development-1"
+              target="_blank"
+              rel="noopener"
+              class="project-link"
+              >View repository <i class="fa-solid fa-arrow-up-right-from-square"></i
+            ></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== EDUCATION ========== -->
+    <section class="education" id="education">
+      <h2 class="heading">My <span>Education</span></h2>
+      <p class="section-sub">Academic background.</p>
+
+      <div class="edu-card">
+        <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+        <div class="edu-content">
+          <h3>B.Sc. in Software Engineering</h3>
+          <span class="edu-place"
+            >Al-Aqsa University — Faculty of Computing and Information
+            Technology</span
+          >
+          <p>
+            Coursework spanning object-oriented programming, data
+            structures, information retrieval, mobile app development and
+            software engineering practice, with hands-on projects applying
+            each topic.
+          </p>
+          <div class="tag-list">
+            <span class="tag">OOP</span>
+            <span class="tag">Data Structures</span>
+            <span class="tag">Information Retrieval</span>
+            <span class="tag">Mobile Development</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== EXPERIENCE ========== -->
+    <section class="experience" id="experience">
+      <h2 class="heading">My <span>Experience</span></h2>
+      <p class="section-sub">Team work and applied practice.</p>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Binary Knights — ByteBloom Academy</h3>
+            <span class="edu-place">Software Engineering Team Member</span>
+            <p>
+              Building <strong>LogiRoute</strong>, a Kotlin-based logistics
+              system, as part of a four-person team under the supervision
+              of Eng. Mohammed Al-Hams. Contributed OOP domain modeling,
+              graph-building for route data, a polymorphic pricing engine
+              using the Strategy pattern, and a consistent-hashing ring for
+              load distribution — collaborating through a Git Flow Lite
+              branching workflow.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Kotlin</span>
+              <span class="tag">Design Patterns</span>
+              <span class="tag">Team Collaboration</span>
+              <span class="tag">Git Flow</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Independent &amp; Collaborative Projects</h3>
+            <span class="edu-place">Web &amp; Mobile Development</span>
+            <p>
+              Designed and shipped independent projects end-to-end —
+              including Gaza's Memory Platform, a Firebase-backed storytelling
+              app — covering architecture, security rules and UI, alongside
+              coursework projects in Android and Python.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Firebase</span>
+              <span class="tag">Android</span>
+              <span class="tag">Python</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="contact" id="contact">
+      <h2 class="heading">Get In <span>Touch</span></h2>
+      <p class="section-sub">
+        Have a project in mind or just want to say hi? My inbox is open.
+      </p>
+
+      <div class="contact-grid">
+        <a
+          href="mailto:ahmadfarani268@gmail.com"
+          class="contact-card"
+        >
+          <i class="fa-solid fa-envelope"></i>
+          <h3>Email</h3>
+          <span>ahmadfarani268@gmail.com</span>
+        </a>
+
+        <a
+          href="https://www.linkedin.com/in/ahmed-farani-7b3a6b22a/"
+          target="_blank"
+          rel="noopener"
+          class="contact-card"
+        >
+          <i class="fa-brands fa-linkedin"></i>
+          <h3>LinkedIn</h3>
+          <span>Ahmed Farani</span>
+        </a>
+
+        <a
+          href="https://github.com/ahmedfarani"
+          target="_blank"
+          rel="noopener"
+          class="contact-card"
+        >
+          <i class="fa-brands fa-github"></i>
+          <h3>GitHub</h3>
+          <span>@ahmedfarani</span>
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-inner">
+        <a href="#home" class="logo">Ahmed<span>.</span></a>
+
+        <div class="footer-social">
+          <a
+            href="https://www.linkedin.com/in/ahmed-farani-7b3a6b22a/"
+            target="_blank"
+            rel="noopener"
+            aria-label="LinkedIn"
+            ><i class="fa-brands fa-linkedin"></i
+          ></a>
+          <a
+            href="https://github.com/ahmedfarani"
+            target="_blank"
+            rel="noopener"
+            aria-label="GitHub"
+            ><i class="fa-brands fa-github"></i
+          ></a>
+          <a
+            href="https://www.instagram.com/ahmad_farani19/"
+            target="_blank"
+            rel="noopener"
+            aria-label="Instagram"
+            ><i class="fa-brands fa-instagram"></i
+          ></a>
+          <a href="mailto:ahmadfarani268@gmail.com" aria-label="Email"
+            ><i class="fa-solid fa-envelope"></i
+          ></a>
+        </div>
+
+        <a href="#home" class="back-to-top"
+          >Back to top <i class="fa-solid fa-arrow-up"></i
+        ></a>
+      </div>
+
+      <p class="footer-copy">
+        &copy; <span id="year"></span> Ahmed Farani. Built with HTML, CSS
+        &amp; JavaScript.
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
   </body>
 </html>
